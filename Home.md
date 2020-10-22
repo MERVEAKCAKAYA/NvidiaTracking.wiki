@@ -1,6 +1,7 @@
 <h1><b>NVIDIA JETSON NANO İLE NESNE TAKİBİ</b></h1>
 <b>1- NVIDIA JETSON NANO KARTI </b>
 <br></br>
+<img src="https://www.robotistan.com/nvidia-jetson-nano-gelistirme-kiti-27314-82-O.jpg">
 <p>NVIDIA Jetson Nano,  NVIDIA şirketinin geliştirmiş olduğu geliştirme kartıdır.
 NVIDIA Jetson Nano geliştirme kartı, modern yapay zeka uygulamalarını  küçük  boyutta,  yüksek güçte ve düşük maliyette çalıştırmak için hesaplama performansını sunar. Yapay zeka uygulama geliştiricileri   artık görüntü sınıflandırma, nesne algılama, segmentasyon ve ses işleme gibi uygulamaları, yüksek maliyet ve yüksek donanımsal özelliklere gerek duymadan Jetson Nano geliştirme kartı ile yapabilmektedir ve sadece bu işlemleri yaparken yalnızca 5 watt güç harcamaktadır.</p>
 <br>
