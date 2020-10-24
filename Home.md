@@ -269,7 +269,7 @@ Hedefin yeni konumunun öğrenilmesi için aşağıdaki formülden yararlanılı
 
 Yeni gelen kare için hedef pencere ön işlemeden geçirilir ve yeni birFi bulunur. Önceki adımlarda Gi / Fi işlemi yapılarak H*değeri bulunmuştu. Sonrasında bu değişkenler denklemde yerine yazılır ve G değeri (FFT den geçirilirmiş gauss dağılımı) elde edilir. Bu değer üzerinden tekrar FFT uygulanır ve gauss dağılımının yeni kare için güncellenmiş hali elde edilir. Bu dağılımın maksimum değeri takip penceresinin yeni merkezini verir. Gauss dağılımının kare sayısına göre değişimi aşağıda gösterilmiştir : 
 
-<img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/13.PNG?raw=true"></img>
+<img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/8.PNG?raw=true"></img>
 
 <img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/12.PNG?raw=true"></img>
 
