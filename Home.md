@@ -182,7 +182,9 @@ def _get_gauss_response(self, img, gt):
 </p>
 <p>1- Yapay hedef, Hızlı Fourier Dönüşümü kullanılarak Fourier alanına dönüştürülür. Python dilinde numpy paketindeki np.fft.fft2 () fonksiyonu görüntüleri Fourier etki alanına dönüştürmek için kullanılır.</p>
 <p>2- Tam filtreyi elde etmek için aşağıdaki denklem kullanılır:
-<img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/6.PNG?raw=true"> </img>
+
+<img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/6.PNG?raw=true"></img>
+
 </p>
 <p>3- H*, frekans alanındaki filtrenin kompleks bir eşleniğidir. F, Fourier etki alanındaki önceden işlenmiş şablondur.G, Fourier alanındaki yapay hedef görüntüsüdür ve F*, F'nin kompleks bir eşleniğidir. Element-wise çarpma ⊙ sembolü ile gösterilir.  sıfıra bölmeyi önlemek için kullanılır ve çok küçük bir değer ifade eder.
 </p>
