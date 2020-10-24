@@ -271,7 +271,7 @@ Yeni gelen kare için hedef pencere ön işlemeden geçirilir ve yeni birFi bulu
 
 <img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/8.PNG?raw=true"></img>
 
-<img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/9.PNG?raw=true"></img>
+<img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/12.PNG?raw=true"></img>
 
 
 <img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/10.PNG?raw=true"></img>
