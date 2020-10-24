@@ -2,11 +2,12 @@
 <b>1- NVIDIA JETSON NANO KARTI </b>
 <br></br>
 <img src="https://www.robotistan.com/nvidia-jetson-nano-gelistirme-kiti-27314-82-O.jpg">
+</img>
+
+
+
 <p>NVIDIA Jetson Nano,  NVIDIA şirketinin geliştirmiş olduğu geliştirme kartıdır.
 NVIDIA Jetson Nano geliştirme kartı, modern yapay zeka uygulamalarını  küçük  boyutta,  yüksek güçte ve düşük maliyette çalıştırmak için hesaplama performansını sunar. Yapay zeka uygulama geliştiricileri   artık görüntü sınıflandırma, nesne algılama, segmentasyon ve ses işleme gibi uygulamaları, yüksek maliyet ve yüksek donanımsal özelliklere gerek duymadan Jetson Nano geliştirme kartı ile yapabilmektedir ve sadece bu işlemleri yaparken yalnızca 5 watt güç harcamaktadır.</p>
-
-
-
 <br>
 <p>Örneğin; Jetson Nano, modern yapay zeka algoritmalarını hızlı bir şekilde çalıştırmak için 472 GFLOP sunar. Bu nedenle derin öğrenmede kullanılan birden çok sinir ağını paralel olarak çalıştırıp yüksek çözünürlüklü birkaç sensörü eş zamanlı olarak işleyerek uygulamalar üretebilirsiniz.</p>
 <br></br>
@@ -138,8 +139,16 @@ def window_func_2d(height, width):
 <b>5.2 YAPAY HEDEF</b>
 <p>Yapay hedef, izlenecek nesnenin konumunda Gaussian tepe noktasına sahip ve yapay olarak oluşturulmuş bir görüntüdür. Yapay bir hedef giriş görüntüsünü, filtre oluşturmak için ilgili korelasyon çıkışıyla eşlemek için kullanılır. Aşağıdaki denklem hedef görüntüyü yapay hedef haline getirmek için kullanılır.
 </p>
+<img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/2.PNG?raw=true"></img>
+
+<img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/3.PNG?raw=true"></img>
+
+<img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/4.PNG?raw=true"></img>
 
 <p>İlk görüntüde bir hedef belirleniyor ve pencere içine alınıyor, ikinci görüntü de ise hedefin merkezi Gaussian tepe noktası olarak kullanılıyor ve bir yapay hedef oluşturuluyor. Bu işlemin python kodu aşağıda verilmiştir. </p>
+
+<img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/5.PNG?raw=true"></img>
+
 
 ```
 def _get_gauss_response(self, img, gt):
@@ -173,6 +182,7 @@ def _get_gauss_response(self, img, gt):
 </p>
 <p>1- Yapay hedef, Hızlı Fourier Dönüşümü kullanılarak Fourier alanına dönüştürülür. Python dilinde numpy paketindeki np.fft.fft2 () fonksiyonu görüntüleri Fourier etki alanına dönüştürmek için kullanılır.</p>
 <p>2- Tam filtreyi elde etmek için aşağıdaki denklem kullanılır:
+<img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/6.PNG?raw=true"> </img>
 </p>
 <p>3- H*, frekans alanındaki filtrenin kompleks bir eşleniğidir. F, Fourier etki alanındaki önceden işlenmiş şablondur.G, Fourier alanındaki yapay hedef görüntüsüdür ve F*, F'nin kompleks bir eşleniğidir. Element-wise çarpma ⊙ sembolü ile gösterilir.  sıfıra bölmeyi önlemek için kullanılır ve çok küçük bir değer ifade eder.
 </p>
@@ -253,10 +263,21 @@ def __init__(self,frame,roi,sigma,lr):
 <p>Takipçi, filtreyi başlattıktan sonra hedefi izlemeye başladığında, her kare için hedefin yeni bir konumu elde edilir. Hareketli bir izleme penceresi için pencerenin merkezi, her yeni kare için elde edilen nesnenin yeni konumu ile güncellenir. Hedefin yeni x - y koordinatları izleme penceresinin yeni merkezi olur. 
 Hedefin yeni konumunun öğrenilmesi için aşağıdaki formülden yararlanılır :
 
-Yeni gelen kare için hedef pencere ön işlemeden geçirilir ve yeni birFi bulunur. Önceki adımlarda Gi / Fi işlemi yapılarak H*değeri bulunmuştu. Sonrasında bu değişkenler denklemde yerine yazılır ve G değeri (FFT den geçirilirmiş gauss dağılımı) elde edilir. Bu değer üzerinden tekrar FFT uygulanır ve gauss dağılımının yeni kare için güncellenmiş hali elde edilir. Bu dağılımın maksimum değeri takip penceresinin yeni merkezini verir. 
+<img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/7.PNG?raw=true"></img>
+
+Yeni gelen kare için hedef pencere ön işlemeden geçirilir ve yeni birFi bulunur. Önceki adımlarda Gi / Fi işlemi yapılarak H*değeri bulunmuştu. Sonrasında bu değişkenler denklemde yerine yazılır ve G değeri (FFT den geçirilirmiş gauss dağılımı) elde edilir. Bu değer üzerinden tekrar FFT uygulanır ve gauss dağılımının yeni kare için güncellenmiş hali elde edilir. Bu dağılımın maksimum değeri takip penceresinin yeni merkezini verir. Gauss dağılımının kare sayısına göre değişimi aşağıda gösterilmiştir : 
+
+<img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/8.PNG?raw=true"></img>
+
+<img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/9.PNG?raw=true"></img>
+
+
+<img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/10.PNG?raw=true"></img>
 
 </p>
-<p>Takip penceresi yeni konumuna getirildikten sonra Fi değeri bu konum için tekrar hesaplanır ve aşağıdaki denklemler kullanılarak takip filtresi güncellenir :
+<p>Takip penceresi yeni konumuna getirildikten sonra Fi değeri bu konum için tekrar hesaplanır ve aşağıdaki denklemler kullanılarak takip filtresi güncellenir:
+
+<img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/11.PNG?raw=true"></img>
 
 η öğrenme oranıdır. Bu oran ile son karelere daha fazla ağırlık verilir ve önceki karelerin etkisinin zamanla azalması sağlanır. Bu oran denemeler sonucunda 0.125 olarak belirlenmiştir. 
 
@@ -333,4 +354,3 @@ def update(self,frame):
 <p><b>Adım 3:</b> Kameranızın Jetson Nano'ya takılı olduğundan emin olunuz.</p>
 <p><b>Adım 4:</b> Terminali açınız. <b>cd tracker</b> yazıp enter'a basınız. Böylece daha önceden oluşturup içerisine kodları atadığınız dosya dizinine gireceksiniz. Ardından <b>python demo.py</b> yazıp enter'a basınız. Kodunuz çalışmaya başlayacaktır.</p>
 <p><b>Adım 5: </b>Kod çalışınca ekrana kamera sekmesi açılacaktır. Kameradan takip edilecek nesneyi seçip space tuşuna basınız. Ve nesneyi hareket ettirip algoritmayı test ediniz.</p> 
-
