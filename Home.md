@@ -5,7 +5,7 @@
 <p>NVIDIA Jetson Nano,  NVIDIA şirketinin geliştirmiş olduğu geliştirme kartıdır.
 NVIDIA Jetson Nano geliştirme kartı, modern yapay zeka uygulamalarını  küçük  boyutta,  yüksek güçte ve düşük maliyette çalıştırmak için hesaplama performansını sunar. Yapay zeka uygulama geliştiricileri   artık görüntü sınıflandırma, nesne algılama, segmentasyon ve ses işleme gibi uygulamaları, yüksek maliyet ve yüksek donanımsal özelliklere gerek duymadan Jetson Nano geliştirme kartı ile yapabilmektedir ve sadece bu işlemleri yaparken yalnızca 5 watt güç harcamaktadır.</p>
 
-<img src="https://github.com/MERVEAKCAKAYA/PrivateMosseImages/blob/main/1.PNG?raw=true">
+
 
 <br>
 <p>Örneğin; Jetson Nano, modern yapay zeka algoritmalarını hızlı bir şekilde çalıştırmak için 472 GFLOP sunar. Bu nedenle derin öğrenmede kullanılan birden çok sinir ağını paralel olarak çalıştırıp yüksek çözünürlüklü birkaç sensörü eş zamanlı olarak işleyerek uygulamalar üretebilirsiniz.</p>
@@ -132,6 +132,8 @@ def window_func_2d(height, width):
 	return win
 
 ```
+
+<img src="https://github.com/MERVEAKCAKAYA/MosseImages/blob/main/1.png?raw=true">
 <br></br>
 <b>5.2 YAPAY HEDEF</b>
 <p>Yapay hedef, izlenecek nesnenin konumunda Gaussian tepe noktasına sahip ve yapay olarak oluşturulmuş bir görüntüdür. Yapay bir hedef giriş görüntüsünü, filtre oluşturmak için ilgili korelasyon çıkışıyla eşlemek için kullanılır. Aşağıdaki denklem hedef görüntüyü yapay hedef haline getirmek için kullanılır.
