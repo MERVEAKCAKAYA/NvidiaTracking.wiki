@@ -7,15 +7,15 @@
 
 
 <p>NVIDIA Jetson Nano,  NVIDIA şirketinin geliştirmiş olduğu geliştirme kartıdır.
-NVIDIA Jetson Nano geliştirme kartı, modern yapay zeka uygulamalarını  küçük  boyutta,  yüksek güçte ve düşük maliyette çalıştırmak için hesaplama performansını sunar. Yapay zeka uygulama geliştiricileri   artık görüntü sınıflandırma, nesne algılama, segmentasyon ve ses işleme gibi uygulamaları, yüksek maliyet ve yüksek donanımsal özelliklere gerek duymadan Jetson Nano geliştirme kartı ile yapabilmektedir ve sadece bu işlemleri yaparken yalnızca 5 watt güç harcamaktadır.</p><p style="color:blue">[1]</p>
+NVIDIA Jetson Nano geliştirme kartı, modern yapay zeka uygulamalarını  küçük  boyutta,  yüksek güçte ve düşük maliyette çalıştırmak için hesaplama performansını sunar. Yapay zeka uygulama geliştiricileri   artık görüntü sınıflandırma, nesne algılama, segmentasyon ve ses işleme gibi uygulamaları, yüksek maliyet ve yüksek donanımsal özelliklere gerek duymadan Jetson Nano geliştirme kartı ile yapabilmektedir ve sadece bu işlemleri yaparken yalnızca 5 watt güç harcamaktadır.</p>
 <br>
-<p>Örneğin; Jetson Nano, modern yapay zeka algoritmalarını hızlı bir şekilde çalıştırmak için 472 GFLOP sunar. Bu nedenle derin öğrenmede kullanılan birden çok sinir ağını paralel olarak çalıştırıp yüksek çözünürlüklü birkaç sensörü eş zamanlı olarak işleyerek uygulamalar üretebilirsiniz.</p>
+<p>Örneğin; Jetson Nano, modern yapay zeka algoritmalarını hızlı bir şekilde çalıştırmak için 472 GFLOP sunar. Bu nedenle derin öğrenmede kullanılan birden çok sinir ağını paralel olarak çalıştırıp yüksek çözünürlüklü birkaç sensörü eş zamanlı olarak işleyerek uygulamalar üretebilirsiniz.[1]</p>
 <br></br>
 <b>2- NVIDIA JETSON NANO KARTI GİRİŞ/ÇIKIŞ ÖZELLİKLERİ</b>
 <br></br>
 <p>NVIDIA Jetson kartının ön kısmında micro USB ve power jack girişleri bulunmaktadır. Bu girişler sayesinde geliştirme kartımıza enerji verebiliyoruz. Ayrıca micro USB girişine bilgisayarınıza bağlayıp monitör gibi dış birimlere gerek duymadan kullanabilirsiniz. 1 adet HDMI girişi bulunmaktadır. Bu giriş ile geliştirme kartını ekrana bağlayabilirsiniz ve bu durumdan dolayı NVIDIA firması Jetson Nano kartını bilgisayar gibi kullanabilme imkanı sunmaktadır. Bir başka giriş olarak Ethernet girişi bulunmaktadır. NVIDIA Jetson Nano geliştirme kartında WIFI modulü bulunmamaktadır Bu durumdan dolayı geliştirme kartınızı internete bağlamak için Ethernet girişini kullanmalısınız. Eğer WIFI ile bağlanmak istiyorsanız WIFI modulü almanız gerekmektedir. Son olarak 4 tane USB 3.0 girişi bulunmaktadır. USB giriş sayısı diğer geliştirme kartlarına göre fazla olmasından dolayı projelerinizde avantaj sağlamaktadır. Kartın üst tarafında ısınmaları minumum düzeye indirmek amacıyla soğutucu bulunmaktadır.</p>
 <br></br>
-<p>NVIDIA Jetson Nano kartının üzerinde 40 tane GPIO (General Purpose Input Output)  pini bulunmaktadır. Bu pinlerde 2 tane 5 volt girişi (vcc), 2 tane 3.3 volt girişi 8 tane toprak (GND) girişi bulunmaktadır. Aynı zamanda Jetson Nano geliştirme kartı haberleşme pinlerine sahiptir ve bu haberleşme pinleri ile diğer geliştirme kartları, mikrodenetleyiciler veya sistemler ile haberleşme yapılabilmektedir. Bu sayede Jetson Nano geliştirme kartı ile endüstriyel projeler yapabilme imkanınız bulunmaktadır.</p>
+<p>NVIDIA Jetson Nano kartının üzerinde 40 tane GPIO (General Purpose Input Output)  pini bulunmaktadır. Bu pinlerde 2 tane 5 volt girişi (vcc), 2 tane 3.3 volt girişi 8 tane toprak (GND) girişi bulunmaktadır. Aynı zamanda Jetson Nano geliştirme kartı haberleşme pinlerine sahiptir ve bu haberleşme pinleri ile diğer geliştirme kartları, mikrodenetleyiciler veya sistemler ile haberleşme yapılabilmektedir. Bu sayede Jetson Nano geliştirme kartı ile endüstriyel projeler yapabilme imkanınız bulunmaktadır.[2]</p>
 <br></br>
 <b>3- NVIDIA JETSON NANO KARTI DONANIMSAL ÖZELLİKLERİ</b>
 <br></br>
@@ -27,7 +27,7 @@ NVIDIA Jetson Nano geliştirme kartı, modern yapay zeka uygulamalarını  küç
 Aritmetik ve mantıksal işlem yapma yeteneğine sahip olan işlemciler, kısaca bilgisayarların verileri işleyen ve yazılım komutlarını gerçekleştiren bölümü olarak ifade edilebilir. NVIDIA Jetson Nano geliştirme kartı CPU’da ARM mimarisini kullanmaktadır. Verimliliği yüksek olmasından ve maliyeti düşük olmasından dolayı tablet, telefon vb. elektronik aletlerde kullanılmaktadır. Nvidia Jetson Nano Kartı "4-Core ARM A57 1.43 GHz"'e sahiptir. </p>
 <br></br>
 <b>3.3 BELLEK</b>
-<p>Rastgele erişimli hafıza mikroişlemcili sistemlerde kullanılan bir tür veri deposudur. RAM; bilgisayar, ekran kartı ve birçok mikroişlemci modülünün içinde daimi olarak yer alan bir parçadır. Bilgisayarlar genellikle o an üzerinde çalıştıkları programlar ve işlemlerle ilgili bilgileri RAM diye adlandırılan bu hafıza bölümünde tutarlar. Nvidia Jetson Nano Kartı "   4 GB 64 Bit LPDDR4 | 25.6 GB/s"'ye sahiptir. </p>
+<p>Rastgele erişimli hafıza mikroişlemcili sistemlerde kullanılan bir tür veri deposudur. RAM; bilgisayar, ekran kartı ve birçok mikroişlemci modülünün içinde daimi olarak yer alan bir parçadır. Bilgisayarlar genellikle o an üzerinde çalıştıkları programlar ve işlemlerle ilgili bilgileri RAM diye adlandırılan bu hafıza bölümünde tutarlar. Nvidia Jetson Nano Kartı "   4 GB 64 Bit LPDDR4 | 25.6 GB/s"'ye sahiptir.[3] </p>
 <br></br>
 <b>4- NVIDIA JETSON NANO KARTI KURULUM</b>
 <br></br>
@@ -356,3 +356,8 @@ def update(self,frame):
 <p><b>Adım 3:</b> Kameranızın Jetson Nano'ya takılı olduğundan emin olunuz.</p>
 <p><b>Adım 4:</b> Terminali açınız. <b>cd tracker</b> yazıp enter'a basınız. Böylece daha önceden oluşturup içerisine kodları atadığınız dosya dizinine gireceksiniz. Ardından <b>python demo.py</b> yazıp enter'a basınız. Kodunuz çalışmaya başlayacaktır.</p>
 <p><b>Adım 5: </b>Kod çalışınca ekrana kamera sekmesi açılacaktır. Kameradan takip edilecek nesneyi seçip space tuşuna basınız. Ve nesneyi hareket ettirip algoritmayı test ediniz.</p> 
+<br></br>
+<b>7. KAYNAKÇA</b>
+<p>[1] https://www.veribilimiokulu.com/nvidia-jetson-nano-1/</p>
+<p>[2] https://www.veribilimiokulu.com/nvidia-jetson-nano-1/</p>
+<p>[3] https://www.veribilimiokulu.com/nvidia-jetson-nano-1/</p>
